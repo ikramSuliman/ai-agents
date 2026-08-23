@@ -1,0 +1,7 @@
+ "experience_id","position_id","name","description","hyperlink","start_date","end_date"
+"1","1","Full-Stack Web Development","Developed modern and responsive full-stack web applications using front-end and back-end technologies while continuously improving my programming skills.",NULL,"2023-01-01",NULL
+"2","1","Smart Fashion Store","Built an AI-powered e-commerce website with product management, user authentication, and AI-based recommendations.",NULL,"2026-01-01","2026-12-31"
+"3","2","Artificial Intelligence & Machine Learning","Currently learning Artificial Intelligence and Machine Learning to integrate intelligent features into web applications and build smarter digital solutions.",NULL,"2024-01-01",NULL
+"4","3","Sawaed Foundation","Completed a four-month volunteer experience at Sawaed Foundation, working as a Data Management Assistant and supporting the manager in organizing and managing data-related tasks.",NULL,"2024-01-01","2024-05-01"
+"5","4","Autodesk Maya","Designed and modeled 3D characters using Autodesk Maya as a personal hobby, enhancing creativity and 3D design skills.",NULL,"2024-01-01",NULL
+"6","1","Shift Company Training","Completed a training program at Shift Company focused on Laravel framework and GitHub. Learned backend development concepts, Laravel application structure, version control, and collaborative development workflows using GitHub.",NULL,"2023-05-01","2023-10-01"
